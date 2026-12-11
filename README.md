@@ -1,25 +1,96 @@
-<h1 align="center">Hi 👋, I'm ASIM</h1>
-<h3 align="center">A passionate coder from India</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/8a9c7f854df987a0b488caf7b4ca6fb56e368e1a0b85602574da94c19d1c2d2e/68747470733a2f2f70687973696373677572756b756c2e66696c65732e776f726470726573732e636f6d2f323031392f30322f6368617261637465722d312e676966">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lemniscate1by0&label=Profile%20views&color=0e75b6&style=flat" alt="lemniscate1by0" /> </p>
+import pypandoc
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lemniscate1by0" alt="lemniscate1by0" /></a> </p>
+readme = r'''<div align="center">
 
-<p align="left"> <a href="https://twitter.com/asim_shaw10" target="blank"><img src="https://img.shields.io/twitter/follow/asim_shaw10?logo=twitter&style=for-the-badge" alt="asim_shaw10" /></a> </p>
+# Hi, I'm Asim Shaw 👋
+### A passionate Software Developer
 
-- 📫 How to reach me **asimshaw10gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/asim_shaw10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="asim_shaw10" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/asimshaw10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="asimshaw10" height="30" width="40" /></a>
+<p>
+  <a href="https://www.linkedin.com/in/asim-shaw-aa0901268/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:asimshaw10@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://leetcode.com/asimshaw10/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Developer;Building+and+learning+every+day;Java+%7C+Spring+Boot+%7C+SQL;Turning+ideas+into+working+software" alt="Typing SVG" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lemniscate1by0&show_icons=true&locale=en&layout=compact" alt="lemniscate1by0" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=lemniscate1by0&show_icons=true&locale=en" alt="lemniscate1by0" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lemniscate1by0&" alt="lemniscate1by0" /></p>
+## 👨‍💻 About Me
+
+- 💻 Software developer interested in building useful, reliable applications.
+- ☕ Working with **Java** and **Spring Boot**.
+- 🧩 Enjoy solving problems and strengthening my software engineering fundamentals.
+- 🛠️ Exploring backend development, databases, Linux, and web technologies.
+- 🌱 Always learning, experimenting, and improving through hands-on projects.
+
+---
+
+## 🧰 Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,js" alt="Java, C++, C and JavaScript"/>
+</p>
+
+### Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,maven,mysql" alt="Spring, Maven and MySQL"/>
+</p>
+
+### Web Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/>
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" alt="Git, GitHub, Linux, VS Code, IntelliJ IDEA and Eclipse"/>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lemniscate1by0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Asim's GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lemniscate1by0&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=lemniscate1by0&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with fellow developers, exchanging ideas, and learning from the community.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/asim-shaw-aa0901268/">
+    <img src="https://img.shields.io/badge/LinkedIn-Asim%20Shaw-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:asimshaw10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-asimshaw10%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://leetcode.com/asimshaw10/">
+    <img src="https://img.shields.io/badge/LeetCode-asimshaw10-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+</p>
+
+<div align="center">
+  <sub>Thanks for stopping by! ⭐ Feel free to explore my repositories.</sub>
+</div>
+'''
+
+output_path = "/mnt/data/README.md"
+pypandoc.convert_text(readme, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
+print(f"Created: {output_path}")
