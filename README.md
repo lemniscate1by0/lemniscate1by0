@@ -44,11 +44,11 @@
 <!-- Row 1: Programming Languages + Database -->
 <p align="center">
   <strong>💻 Programming Languages</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>🗄️ Database</strong>
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=java,cpp,c,js" height="48" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=mysql" height="48" />
 </p>
 
@@ -57,11 +57,11 @@
 <!-- Row 2: Backend + Web Technologies -->
 <p align="center">
   <strong>⚙️ Backend & Build Tools</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>🌐 Web Technologies</strong>
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=spring,maven" height="48" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=html,css" height="48" />
 </p>
 
