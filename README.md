@@ -36,55 +36,43 @@
 
 
 
+
 <div align="center">
 
 ## 🧰 Languages, Frameworks & Tools
 
-<table width="100%" border="0" frame="void" rules="none" cellpadding="18" cellspacing="0">
-<tr>
-<td align="center" width="50%" valign="middle">
+<!-- Row 1: Programming Languages + Database -->
+<p align="center">
+  <strong>💻 Programming Languages</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>🗄️ Database</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,js" height="48" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql" height="48" />
+</p>
 
-### 💻 Programming Languages
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=java,cpp,c,js" />
+<!-- Row 2: Backend + Web Technologies -->
+<p align="center">
+  <strong>⚙️ Backend & Build Tools</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>🌐 Web Technologies</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=spring,maven" height="48" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=html,css" height="48" />
+</p>
 
-</td>
-<td align="center" width="50%" valign="middle">
+<br/><br/>
 
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=mysql" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%" valign="middle">
-
-### ⚙️ Backend & Build Tools
-
-<img src="https://skillicons.dev/icons?i=spring,maven" />
-
-</td>
-<td align="center" width="50%" valign="middle">
-
-### 🌐 Web Technologies
-
-<img src="https://skillicons.dev/icons?i=html,css" />
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center" valign="middle">
-
-### 🛠️ Development Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" />
-
-</td>
-</tr>
-</table>
+<!-- Row 3: Development Tools -->
+<p align="center">
+  <strong>🛠️ Development Tools & Platforms</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" height="48" />
+</p>
 
 </div>
 
