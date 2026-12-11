@@ -1,16 +1,15 @@
-import pypandoc
 
-readme = r'''<div align="center">
+<div align="center">
 
 # Hi, I'm Asim Shaw 👋
-### A passionate Software Developer
+### A Passionate Software Developer
 
 <p>
   <a href="https://www.linkedin.com/in/asim-shaw-aa0901268/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:asimshaw10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://leetcode.com/asimshaw10/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
@@ -25,72 +24,47 @@ readme = r'''<div align="center">
 
 ## 👨‍💻 About Me
 
-- 💻 Software developer interested in building useful, reliable applications.
+- 💻 Software Developer passionate about building useful and reliable applications.
 - ☕ Working with **Java** and **Spring Boot**.
-- 🧩 Enjoy solving problems and strengthening my software engineering fundamentals.
+- 🧩 Enjoy solving problems and strengthening software engineering fundamentals.
 - 🛠️ Exploring backend development, databases, Linux, and web technologies.
 - 🌱 Always learning, experimenting, and improving through hands-on projects.
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Languages, Frameworks & Tools
 
-### Languages
+### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,js" alt="Java, C++, C and JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,js" alt="Programming Languages"/>
 </p>
 
-### Backend & Database
+### ⚙️ Backend & Build Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,maven,mysql" alt="Spring, Maven and MySQL"/>
+  <img src="https://skillicons.dev/icons?i=spring,maven" alt="Backend and Build Tools"/>
 </p>
 
-### Web Technologies
+### 🌐 Web Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="Web Technologies"/>
 </p>
 
-### Tools & Platforms
+### 🗄️ Database
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" alt="Git, GitHub, Linux, VS Code, IntelliJ IDEA and Eclipse"/>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Database"/>
+</p>
+
+### 🛠️ Development Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" alt="Development Tools"/>
 </p>
 
 ---
 
-## 📊 GitHub Statistics
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lemniscate1by0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Asim's GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lemniscate1by0&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+### ✨ Thanks for visiting my profile!
+
+*Keep Coding. Keep Building. Keep Growing.* 🚀
+
 </div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=lemniscate1by0&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with fellow developers, exchanging ideas, and learning from the community.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/asim-shaw-aa0901268/">
-    <img src="https://img.shields.io/badge/LinkedIn-Asim%20Shaw-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:asimshaw10@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-asimshaw10%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://leetcode.com/asimshaw10/">
-    <img src="https://img.shields.io/badge/LeetCode-asimshaw10-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-</p>
-
-<div align="center">
-  <sub>Thanks for stopping by! ⭐ Feel free to explore my repositories.</sub>
-</div>
-'''
-
-output_path = "/mnt/data/README.md"
-pypandoc.convert_text(readme, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
