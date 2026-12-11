@@ -33,55 +33,33 @@
 ---
 
 
+
 <div align="center">
 
 ## 🧰 Languages, Frameworks & Tools
 
-<table>
-<tr>
-<td align="center" width="50%">
-
 ### 💻 Programming Languages
-
 <img src="https://skillicons.dev/icons?i=java,cpp,c,js" />
 
-</td>
-<td align="center" width="50%">
+<br/><br/>
 
 ### 🗄️ Database
-
 <img src="https://skillicons.dev/icons?i=mysql" />
 
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
+<br/><br/>
 
 ### ⚙️ Backend & Build Tools
-
 <img src="https://skillicons.dev/icons?i=spring,maven" />
 
-</td>
-<td align="center" width="50%">
+<br/><br/>
 
 ### 🌐 Web Technologies
-
 <img src="https://skillicons.dev/icons?i=html,css" />
 
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
+<br/><br/>
 
 ### 🛠️ Development Tools & Platforms
-
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,eclipse" />
-
-</td>
-</tr>
-</table>
 
 </div>
 
